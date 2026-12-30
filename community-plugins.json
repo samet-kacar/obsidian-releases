@@ -87449,5 +87449,12 @@
     "author": "壹貓",
     "description": "Import processed Bruker 1D NMR data read-only, then pick peaks, integrate, analyse multiplets, assign structures and write research notes offline. Traditional Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ttiipp123/spectralab-tw"
+  },
+  {
+    "id": "native-graph-idle-animation",
+    "name": "Native Graph Idle Animation",
+    "author": "samet-kacar",
+    "description": "Subtle idle motion for Obsidian's native Graph View. Customizable speed and intensity, pauses on hover, preserves your layout.",
+    "repo": "samet-kacar/obsidian-native-graph-idle-animation"
   }
 ]
